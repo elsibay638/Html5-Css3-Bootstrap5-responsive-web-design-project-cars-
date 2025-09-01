@@ -1,0 +1,134 @@
+html{
+  behavior: smooth;
+}
+.navbar .navbar-nav .nav-link ,
+.navbar-brand {
+  color: black;
+  font-size: 20px;
+  padding-left: 30px;
+}
+.navbar .navbar-nav .nav-link.active{
+  color: #ffc400;
+}
+.navbar .navbar-nav .nav-link:hover{
+  color: #ffc400;
+}
+.navbar{
+margin-left: 400px;
+}
+
+.log-btn{
+  background-color: #ffc400af;
+}
+
+.landing{
+  background-image: url("../image/samuele-errico-piccarini-FMbWFDiVRPs-unsplash.jpg");
+  min-height: 100vh;
+  background-size: cover;
+  padding: 70px;
+}
+
+.landing .main-btn{
+  background-color: #ffc400;
+  margin-top: 20px;
+}
+  .landing .main-btn:hover{
+  background-color: #ffc4006f;
+  color: black;
+}
+.landing h1{
+  color: white;
+}
+.navbar .ser{
+  border: none;
+    border-left: 1px solid black;
+}
+.ser::placeholder{
+  color: black;
+  font-weight: bold;
+}
+
+.navbar .ser:focus {
+  outline: none;
+  box-shadow: none; 
+}
+.se-btn{
+  border: none;
+  color: black;
+}
+.se-btn:hover{
+  background-color: #ffc400
+}
+
+.navbar-toggler:focus{
+  box-shadow: none;
+  
+}
+.main-title ::after{
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 2px;
+  background-color: #ffc400;
+  bottom: -190px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.main-head::after {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 2px;
+  background-color: #ffc400;
+  bottom: 770px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.head{
+  background-color: whitesmoke;
+}
+
+footer .social{
+  text-align: center;
+}
+footer .social a{
+  text-decoration: none;
+  color: blue;
+  font-size: 50px;
+}
+footer .social .fa-facebook{
+  font-size: 50px;
+  color: blue;
+}
+
+footer .social .fa-linkedin{
+  font-size: 50px;
+  color: #0A66c2;
+}
+
+footer .social .fa-github {
+  font-size: 50px;
+  color: #181717;
+}
+
+
+
+footer .box a{
+  font-size: 40px;
+
+  color: black;
+
+}
+
+footer .box{
+  padding-top: 40px;
+
+}
+
+footer .box .fa-google{
+  font-size: 50px;
+  color: brown;
+  
+}
